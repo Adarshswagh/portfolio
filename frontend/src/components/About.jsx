@@ -1,3 +1,5 @@
+'use client';
+
 import React from "react";
 import { about } from "../mock";
 import { Card } from "./ui/card";

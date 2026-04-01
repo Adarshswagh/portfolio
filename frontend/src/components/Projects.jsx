@@ -1,3 +1,5 @@
+'use client';
+
 import React from "react";
 import { projects } from "../mock";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "./ui/card";

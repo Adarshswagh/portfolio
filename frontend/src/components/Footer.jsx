@@ -1,3 +1,5 @@
+'use client';
+
 import React from "react";
 import { personalInfo } from "../mock";
 import { Mail, Linkedin, Github } from "lucide-react";

@@ -1,3 +1,5 @@
+'use client';
+
 import React, { useState, useEffect } from "react";
 import { skills } from "../mock";
 import { Card, CardContent, CardHeader, CardTitle } from "./ui/card";
