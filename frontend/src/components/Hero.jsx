@@ -20,27 +20,27 @@ const Hero = () => {
       id="home"
       className="min-h-screen flex items-center justify-center bg-black text-white relative overflow-hidden"
     >
-      {/* Subtle geometric background */}
+      {/* Animated geometric background */}
       <div className="absolute inset-0 overflow-hidden opacity-5">
-        <div className="absolute top-1/4 left-1/4 w-96 h-96 border border-white rounded-full"></div>
-        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 border border-white rounded-full"></div>
-        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] border border-white rotate-45"></div>
+        <div className="geometric-shape geometric-shape-1"></div>
+        <div className="geometric-shape geometric-shape-2"></div>
+        <div className="geometric-shape geometric-shape-3"></div>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
         <div className="text-center space-y-8">
-          {/* Greeting */}
-          <div className="space-y-2 animate-fade-in">
+          {/* Greeting with fade in animation */}
+          <div className="space-y-2 animate-fade-in-up">
             <p className="text-gray-400 text-lg md:text-xl font-light tracking-wide">
               Hi, I'm
             </p>
-            <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight">
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight animate-scale-in stagger-1">
               {personalInfo.name}
             </h1>
           </div>
 
-          {/* Title */}
-          <div className="space-y-3">
+          {/* Title with stagger animation */}
+          <div className="space-y-3 animate-fade-in-up stagger-2">
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold text-gray-200">
               {personalInfo.title}
             </h2>
@@ -49,11 +49,11 @@ const Hero = () => {
             </p>
           </div>
 
-          {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-8">
+          {/* CTA Buttons with animation */}
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-8 animate-fade-in-up stagger-3">
             <Button
               onClick={() => scrollToSection("#projects")}
-              className="bg-white text-black hover:bg-gray-200 px-8 py-6 text-base font-medium rounded-md transition-all duration-300 flex items-center gap-2 group"
+              className="bg-white text-black hover:bg-gray-200 px-8 py-6 text-base font-medium rounded-md transition-all duration-300 flex items-center gap-2 group shine-effect hover:scale-105"
             >
               View Projects
               <ArrowRight
@@ -64,7 +64,7 @@ const Hero = () => {
             <Button
               onClick={handleDownloadResume}
               variant="outline"
-              className="border-2 border-white text-white hover:bg-white hover:text-black px-8 py-6 text-base font-medium rounded-md transition-all duration-300 flex items-center gap-2"
+              className="border-2 border-white text-white hover:bg-white hover:text-black px-8 py-6 text-base font-medium rounded-md transition-all duration-300 flex items-center gap-2 hover:scale-105"
             >
               <Download size={18} />
               Download Resume
@@ -74,7 +74,7 @@ const Hero = () => {
           {/* Scroll indicator */}
           <div className="pt-16 animate-bounce">
             <div className="w-6 h-10 border-2 border-gray-600 rounded-full mx-auto flex items-start justify-center p-2">
-              <div className="w-1 h-3 bg-gray-600 rounded-full"></div>
+              <div className="w-1 h-3 bg-gray-600 rounded-full animate-float"></div>
             </div>
           </div>
         </div>
